@@ -1,8 +1,360 @@
-<html>
+<!DOCTYPE html>
+<html lang="de">
 <head>
-
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KlarKids – Jeder YouTube-Kanal. Aber nur die, die du erlaubst.</title>
+    <meta name="description" content="Mit KlarKids sieht dein Kind auf YouTube ausschließlich die Kanäle, die du freigibst – auch die guten, die es auf YouTube Kids nicht gibt. Keine Empfehlungen, keine Suche, kein endloser Shorts-Feed." />
+    <meta property="og:title" content="KlarKids – YouTube nur mit den Kanälen, die du erlaubst" />
+    <meta property="og:description" content="Gib jeden YouTube-Kanal frei – und nur den. Ohne Algorithmus, ohne Suche, ohne Shorts-Feed." />
+    <meta property="og:image" content="logo.png" />
+    <meta property="og:locale" content="de_DE" />
+    <link rel="icon" href="logo.png" />
+    <!-- Bewusst keine Google Fonts: Systemschriften laden nichts von Drittanbietern (DSGVO). -->
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <h1>Landing Page für Klarkids. Willkommen!</h1>
+
+    <!-- ============================================================
+    NAVIGATION
+    ============================================================ -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="nav-logo" aria-label="KlarKids – zum Seitenanfang">
+                <img src="logo.png" alt="" />
+                <span>KlarKids</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#problem">Das Problem</a>
+                <a href="#loesung">Die Lösung</a>
+                <a href="#vergleich">Vergleich</a>
+                <a href="#so-gehts">So geht's</a>
+                <a href="#download" class="btn btn-small">Kostenlos starten</a>
+            </nav>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+    <!-- ============================================================
+    HERO
+    ============================================================ -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="eyebrow">YouTube für Kinder – mit Whitelist</span>
+                <h1>Jeder YouTube-Kanal.<br /><span class="accent">Aber nur die, die du erlaubst.</span></h1>
+                <p class="lead">
+                    Dein Kind sieht <strong>ausschließlich</strong> die Kanäle, die du freigibst – auch die guten,
+                    die es auf YouTube Kids nicht gibt. Keine Empfehlungen, keine Suche, kein endloser Shorts-Feed.
+                </p>
+                <div class="hero-cta">
+                    <a href="#download" class="btn">Kostenlos starten</a>
+                    <a href="#so-gehts" class="btn btn-ghost">So funktioniert's</a>
+                </div>
+                <ul class="checks">
+                    <li>Kostenlos für 1 Kind</li>
+                    <li>In wenigen Minuten eingerichtet</li>
+                    <li>Entwickelt in Deutschland</li>
+                </ul>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <figure class="phone phone-back">
+                    <img src="3.jpg" alt="" />
+                    <figcaption>KlarKids – fürs Kind</figcaption>
+                </figure>
+                <figure class="phone phone-front">
+                    <img src="1.jpg" alt="" />
+                    <figcaption>KlarFamily – für dich</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    PROBLEM
+    ============================================================ -->
+    <section class="section" id="problem">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Das Problem</span>
+                <h2>Ein Video ist harmlos. <span class="accent">Das nächste wählt ein Algorithmus.</span></h2>
+                <p>YouTube ist darauf gebaut, Aufmerksamkeit festzuhalten – nicht darauf, was gut für Kinder ist. Das zeigen nicht nur Erfahrungen von Eltern, sondern auch Studien.</p>
+            </div>
+
+            <div class="stats">
+                <article class="stat reveal">
+                    <span class="stat-num">45&nbsp;%</span>
+                    <p>der Vorschaubilder, die YouTube bei typischen Kinder-Suchbegriffen zeigte, wurden als unheimlich, bizarr oder verstörend eingestuft.</p>
+                    <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11137630/" target="_blank" rel="noopener">Radesky et al., JAMA Network Open, 2024</a>
+                </article>
+                <article class="stat reveal">
+                    <span class="stat-num">~40&nbsp;%</span>
+                    <p>der Empfehlungen nach beliebten Vorschul-Sendungen enthielten KI-generierte Videos („AI Slop“).</p>
+                    <a class="source" href="https://fairplayforkids.org/wp-content/uploads/2026/03/YouTube-Letter-AI-Slop.pdf" target="_blank" rel="noopener">New York Times, zitiert im offenen Brief von Fairplay, 2026</a>
+                </article>
+                <article class="stat reveal">
+                    <span class="stat-num">61&nbsp;%</span>
+                    <p>der Eltern, deren Kinder YouTube schauen, sind dort schon auf Inhalte gestoßen, die für Kinder ungeeignet waren.</p>
+                    <a class="source" href="https://www.pewresearch.org/internet/2018/11/07/many-turn-to-youtube-for-childrens-content-even-as-parents-raise-concerns/" target="_blank" rel="noopener">Pew Research Center, 2018</a>
+                </article>
+                <article class="stat reveal">
+                    <span class="stat-num">~60&nbsp;%</span>
+                    <p>der Videos, die 2019/2020 als verstörend für Kinder eingestuft wurden, waren 2021 immer noch online.</p>
+                    <a class="source" href="https://dl.acm.org/doi/10.1145/3501247.3531556" target="_blank" rel="noopener">Gkolemi et al., ACM Web Science, 2022</a>
+                </article>
+            </div>
+
+            <blockquote class="quote reveal">
+                <p>„Sich durch diese Videos zu wühlen ist erschöpfend … es wird immer mehr geben, als ich hinterherkomme.“</p>
+                <cite>Ein Elternteil auf Reddit (r/Parenting), nachdem die 4-jährige Tochter ein verstörendes Video gesehen hatte</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    LÖSUNG: WHITELIST STATT BLACKLIST
+    ============================================================ -->
+    <section class="section section-tint" id="loesung">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Die Lösung</span>
+                <h2>Whitelist statt Blacklist.</h2>
+                <p>Die meisten Schutzfunktionen sperren Schlechtes erst, nachdem es aufgefallen ist. KlarKids dreht das um: Es gibt nur, was du vorher erlaubt hast.</p>
+            </div>
+
+            <div class="versus">
+                <div class="versus-card versus-bad reveal">
+                    <h3>Sperren &amp; hinterherlaufen</h3>
+                    <p class="versus-sub">So funktionieren YouTube und die meisten Filter</p>
+                    <ul>
+                        <li>Alles ist erlaubt, bis jemand es meldet oder sperrt</li>
+                        <li>Der Algorithmus schlägt ständig Neues vor</li>
+                        <li>Jeden Tag kommen unzählige neue Videos dazu</li>
+                        <li>Du reagierst erst, wenn dein Kind es schon gesehen hat</li>
+                    </ul>
+                </div>
+                <div class="versus-card versus-good reveal">
+                    <h3>Erlauben &amp; entspannen</h3>
+                    <p class="versus-sub">So funktioniert KlarKids</p>
+                    <ul>
+                        <li>Nur Kanäle, die du kennst und freigegeben hast</li>
+                        <li>Keine Empfehlungen und keine Suche für dein Kind</li>
+                        <li>Kein endloser Shorts-Feed zum Wischen</li>
+                        <li>Du entscheidest vorher – nicht hinterher</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    VERGLEICH
+    ============================================================ -->
+    <section class="section" id="vergleich">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Vergleich</span>
+                <h2>Warum nicht einfach YouTube Kids?</h2>
+                <p>YouTube Kids zeigt nur Inhalte, die YouTube als Kinder-Inhalte einstuft. Viele großartige Kanäle für Wissen, Experimente oder Basteln fehlen dort – gerade für Kinder ab dem Grundschulalter.</p>
+            </div>
+
+            <div class="table-wrap reveal">
+                <table class="compare">
+                    <thead>
+                        <tr>
+                            <th scope="col"><span class="sr-only">Funktion</span></th>
+                            <th scope="col" class="col-us">KlarKids</th>
+                            <th scope="col">YouTube Kids</th>
+                            <th scope="col">YouTube</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Jeden YouTube-Kanal freigeben</th>
+                            <td class="col-us"><span class="yes">Ja</span></td>
+                            <td><span class="part">Nur Inhalte aus dem YouTube-Kids-Angebot</span></td>
+                            <td><span class="no">Keine Freigabeliste</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Kind sieht nur deine Auswahl</th>
+                            <td class="col-us"><span class="yes">Immer</span></td>
+                            <td><span class="part">Mit Einstellung „Nur genehmigte Inhalte“</span></td>
+                            <td><span class="no">Nein</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Keine algorithmischen Empfehlungen</th>
+                            <td class="col-us"><span class="yes">Ja</span></td>
+                            <td><span class="part">Abhängig von der Einstellung</span></td>
+                            <td><span class="no">Nein</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Kanal per Link oder @Handle hinzufügen</th>
+                            <td class="col-us"><span class="yes">Ja</span></td>
+                            <td><span class="no">Nein</span></td>
+                            <td><span class="no">Nicht vorgesehen</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="footnote">Stand: November 2026. Funktionen von YouTube und YouTube Kids können sich ändern. YouTube und YouTube Kids sind Marken von Google LLC; KlarKids steht in keiner Verbindung zu Google.</p>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    SO GEHT'S
+    ============================================================ -->
+    <section class="section section-tint" id="so-gehts">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">So geht's</span>
+                <h2>Zwei Apps, drei Schritte.</h2>
+                <p>Mit <strong>KlarFamily</strong> verwaltest du alles auf deinem Handy. Dein Kind schaut in <strong>KlarKids</strong> auf seinem eigenen Gerät.</p>
+            </div>
+
+            <ol class="steps">
+                <li class="step reveal">
+                    <div class="step-visual"><div class="mini-phone"><img src="2.jpg" alt="KlarFamily: Kind mit Namen und PIN hinzufügen" loading="lazy" /></div></div>
+                    <div class="step-body">
+                        <span class="step-num">1</span>
+                        <h3>KlarFamily installieren</h3>
+                        <p>Lade KlarFamily auf dein Handy, erstelle ein Konto und lege dein Kind mit einer PIN an.</p>
+                    </div>
+                </li>
+                <li class="step reveal">
+                    <div class="step-visual"><div class="mini-phone"><img src="1.jpg" alt="KlarFamily: Liste der freigegebenen Kanäle" loading="lazy" /></div></div>
+                    <div class="step-body">
+                        <span class="step-num">2</span>
+                        <h3>Kanäle freigeben</h3>
+                        <p>Füge Lieblingskanäle per Link oder @Handle hinzu – zum Beispiel Wissens- oder Bastelkanäle.</p>
+                    </div>
+                </li>
+                <li class="step reveal">
+                    <div class="step-visual"><div class="mini-phone"><img src="3.jpg" alt="KlarKids: Startseite mit den freigegebenen Kanälen" loading="lazy" /></div></div>
+                    <div class="step-body">
+                        <span class="step-num">3</span>
+                        <h3>KlarKids aufs Kindergerät</h3>
+                        <p>Installiere KlarKids auf dem Gerät deines Kindes und melde dich einmal mit deinem Konto an. Dein Kind wählt dann sein Profil und gibt die PIN ein.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    MEDIENPÄDAGOGIK-TIPP
+    ============================================================ -->
+    <section class="section">
+        <div class="container">
+            <div class="tip reveal">
+                <div class="tip-icon" aria-hidden="true">💬</div>
+                <div>
+                    <h2>Mehr als ein Filter</h2>
+                    <p>
+                        Studien zeigen: Am besten schützt eine Kombination aus klaren Regeln <em>und</em> Gesprächen über die Inhalte.
+                        Nutze die Kanal-Auswahl als Anlass, mit deinem Kind darüber zu reden, was es schaut und warum –
+                        und lass die Liste mit deinem Kind mitwachsen.
+                    </p>
+                    <p class="source-line">
+                        Quellen: <a href="https://journals.sagepub.com/doi/10.1177/1077699018754908" target="_blank" rel="noopener">Chen &amp; Shi, 2019</a>,
+                        <a href="https://pubmed.ncbi.nlm.nih.gov/26914217/" target="_blank" rel="noopener">Collier et al., 2016</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    PREISE
+    ============================================================ -->
+    <section class="section section-tint" id="preise">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Preise</span>
+                <h2>Kostenlos starten. Upgraden, wenn du mehr brauchst.</h2>
+            </div>
+
+            <div class="plans">
+                <div class="plan reveal">
+                    <h3>Kostenlos</h3>
+                    <p class="plan-sub">Zum Ausprobieren und für ein Kind</p>
+                    <ul>
+                        <li>1 Kinderprofil</li>
+                        <li>Bis zu 5 Kanäle</li>
+                        <li>Nur freigegebene Kanäle, keine Empfehlungen</li>
+                    </ul>
+                </div>
+                <div class="plan plan-premium reveal">
+                    <span class="plan-badge">Für Familien</span>
+                    <h3>Premium</h3>
+                    <p class="plan-sub">Für mehrere Kinder und große Kanal-Listen</p>
+                    <ul>
+                        <li>Bis zu 5 Kinderprofile</li>
+                        <li>Unbegrenzt viele Kanäle</li>
+                        <li>Jederzeit kündbar über App Store bzw. Google Play</li>
+                    </ul>
+                    <p class="plan-note">Den aktuellen Preis siehst du in der App.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    DOWNLOAD
+    ============================================================ -->
+    <section class="section download" id="download">
+        <div class="container">
+            <div class="section-head section-head-light">
+                <h2>Jetzt kostenlos starten</h2>
+                <p>Du brauchst beide Apps: KlarFamily für dich und KlarKids für dein Kind.</p>
+            </div>
+
+            <div class="apps">
+                <div class="app-card reveal">
+                    <span class="app-step">1 · Auf deinem Handy</span>
+                    <h3>KlarFamily</h3>
+                    <p>Kinder anlegen und Kanäle freigeben.</p>
+                    <div class="store-buttons">
+                        <!-- TODO: App-Store-Link von KlarFamily eintragen (z. B. https://apps.apple.com/app/id…) -->
+                        <a class="store-btn" href="#" data-missing-link>App Store</a>
+                        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.klarkids" target="_blank" rel="noopener">Google Play</a>
+                    </div>
+                </div>
+                <div class="app-card reveal">
+                    <span class="app-step">2 · Auf dem Gerät deines Kindes</span>
+                    <h3>KlarKids</h3>
+                    <p>Hier schaut dein Kind – nur deine Auswahl.</p>
+                    <div class="store-buttons">
+                        <a class="store-btn" href="https://apps.apple.com/app/id6819734026" target="_blank" rel="noopener">App Store</a>
+                        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.KlarKids" target="_blank" rel="noopener">Google Play</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© <span id="year">2026</span> KlarKids</span>
+            <nav aria-label="Rechtliches">
+                <a href="impressum.html">Impressum</a>
+                <a href="datenschutz.html">Datenschutz</a>
+                <a href="mailto:support@klarkids.de">Kontakt</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
