@@ -30,6 +30,7 @@
                 <a href="#loesung">Die Lösung</a>
                 <a href="#vergleich">Vergleich</a>
                 <a href="#so-gehts">So geht's</a>
+                <a href="#kanaele">Kanal-Tipps</a>
                 <a href="#download" class="btn btn-small">Jetzt starten</a>
             </nav>
 
@@ -258,6 +259,27 @@
     </section>
 
     <!-- ============================================================
+    KANAL-TIPPS: Themen-Kacheln
+    Eigene Auswahl. Vor dem Veröffentlichen jeden Kanal selbst prüfen.
+    ============================================================ -->
+    <section class="section" id="kanaele">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Kanal-Tipps</span>
+                <h2>Was soll dein Kind heute lernen?</h2>
+                <p>YouTube kann mehr als Berieselung. Wähle ein Thema und entdecke Kanäle, die es auf YouTube Kids kaum gibt – mit KlarKids gibst du sie mit einem Tipp frei.</p>
+            </div>
+
+            <!-- Themen und Kanäle kommen aus kanaele.js -->
+            <ul class="topic-grid" id="topicGrid"></ul>
+            <div id="topicPanels"></div>
+            <noscript><p class="footnote">Bitte aktiviere JavaScript, um die Kanal-Tipps zu sehen.</p></noscript>
+
+            <p class="footnote">Unsere Auswahl, ohne Kooperation mit den Kanälen. Kanäle verändern sich – schau am besten selbst kurz rein, bevor du freigibst.</p>
+        </div>
+    </section>
+
+    <!-- ============================================================
     MEDIENPÄDAGOGIK-TIPP
     ============================================================ -->
     <section class="section">
@@ -342,6 +364,7 @@
         </div>
     </footer>
 
+    <script src="kanaele.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
