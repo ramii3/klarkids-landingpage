@@ -227,7 +227,7 @@ button:focus-visible {
 .hero {
     position: relative;
     overflow: hidden;
-    padding: 72px 0 96px;
+    padding: 48px 0 96px;
     background:
         radial-gradient(900px 500px at 85% 10%, var(--sky-soft), transparent 70%),
         radial-gradient(700px 400px at 10% 90%, var(--primary-soft), transparent 70%);
@@ -241,7 +241,7 @@ button:focus-visible {
 }
 
 .hero h1 {
-    font-size: clamp(2.3rem, 5vw, 3.6rem);
+    font-size: clamp(2.3rem, 5vw, 3rem);
     font-weight: 800;
     margin-bottom: 20px;
 }
@@ -257,21 +257,62 @@ button:focus-visible {
     color: var(--text);
 }
 
-.hero-cta {
+/* Download-Karte: wichtigstes Element im Hero */
+.hero-download {
+    max-width: 520px;
+    margin-bottom: 18px;
+    padding: 24px;
+    border-radius: 24px;
+    border: 2px solid var(--primary);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.hero-app {
     display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 28px;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+    text-align: left;
 }
 
-/* Store-Buttons der Eltern-App direkt im Hero */
-.hero-stores {
-    margin-bottom: 12px;
+/* Logo hat einen breiten Rand, daher vergrößert (wie in der Navigation) */
+.hero-app img {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    object-fit: cover;
+    transform: scale(1.75);
 }
 
+.hero-app h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.hero-app p {
+    margin-top: 2px;
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+/* Bekannte Store-Buttons, im Hero etwas größer */
 .hero-stores .store-btn {
-    flex: 0 0 auto;
     min-width: 170px;
+    min-height: 64px;
+}
+
+.hero-stores .store-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.hero-stores .store-text {
+    font-size: 1.3rem;
+}
+
+.hero-stores .store-text small {
+    font-size: 0.76rem;
 }
 
 .hero-hint {
@@ -1324,11 +1365,16 @@ button:focus-visible {
 
     .nav-links .btn { margin-top: 14px; }
 
-    .hero { padding: 48px 0 64px; }
+    .hero { padding: 28px 0 64px; }
     .hero-grid { grid-template-columns: 1fr; }
-    .hero-text { text-align: center; }
+    /* Download-Karte direkt unter die Überschrift, damit sie ohne Scrollen sichtbar ist */
+    .hero-text { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .hero-download { order: 1; width: 100%; }
+    .hero-hint { order: 2; }
+    .hero-text .lead { order: 3; }
+    .hero-text .checks { order: 4; }
     .lead { margin-left: auto; margin-right: auto; }
-    .hero-cta, .checks { justify-content: center; }
+    .checks { justify-content: center; }
 
     .hero-visual {
         height: 440px;
@@ -1355,5 +1401,15 @@ button:focus-visible {
     .channel-tabs { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; margin-left: -24px; margin-right: -24px; padding: 0 24px 4px; }
     .channel-tab { flex-shrink: 0; }
     .channel-cta { flex-direction: column; align-items: stretch; text-align: center; }
-    .hero-stores .store-btn { min-width: 0; padding: 9px 14px; }
+    .hero h1 { margin-bottom: 18px; }
+    .hero-download { padding: 18px; }
+    .hero-app { gap: 12px; margin-bottom: 14px; }
+    .hero-app img { width: 48px; height: 48px; }
+    .hero-app h2 { font-size: 1.35rem; }
+    .hero-app p { font-size: 0.9rem; }
+    .hero-stores .store-btn { flex-basis: 100%; min-height: 58px; }
+}
+
+@media (max-width: 350px) {
+    .hero h1 { font-size: 1.95rem; }
 }
