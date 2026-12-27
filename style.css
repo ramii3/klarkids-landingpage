@@ -257,62 +257,26 @@ button:focus-visible {
     color: var(--text);
 }
 
-/* Download-Karte: wichtigstes Element im Hero */
-.hero-download {
-    max-width: 520px;
-    margin-bottom: 18px;
-    padding: 24px;
-    border-radius: 24px;
-    border: 2px solid var(--primary);
-    background: var(--surface);
-    box-shadow: var(--shadow);
+/* Store-Buttons im Hero: gleich breit nebeneinander */
+.hero-stores {
+    max-width: 420px;
+    margin-bottom: 14px;
 }
 
-.hero-app {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 18px;
-    text-align: left;
-}
-
-/* Logo hat einen breiten Rand, daher vergrößert (wie in der Navigation) */
-.hero-app img {
-    width: 60px;
-    height: 60px;
-    flex-shrink: 0;
-    object-fit: cover;
-    transform: scale(1.75);
-}
-
-.hero-app h2 {
-    font-size: 1.6rem;
-    font-weight: 800;
-}
-
-.hero-app p {
-    margin-top: 2px;
-    font-size: 0.95rem;
-    color: var(--muted);
-}
-
-/* Bekannte Store-Buttons, im Hero etwas größer */
 .hero-stores .store-btn {
-    min-width: 170px;
-    min-height: 64px;
-}
-
-.hero-stores .store-icon {
-    width: 32px;
-    height: 32px;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 58px;
 }
 
 .hero-stores .store-text {
-    font-size: 1.3rem;
+    white-space: nowrap;
 }
 
-.hero-stores .store-text small {
-    font-size: 0.76rem;
+/* Zweite Zeile gleichmäßig umbrechen, kein einzelnes Wort am Ende */
+.hero h1 .accent {
+    display: block;
+    text-wrap: balance;
 }
 
 .hero-hint {
@@ -1367,12 +1331,8 @@ button:focus-visible {
 
     .hero { padding: 28px 0 64px; }
     .hero-grid { grid-template-columns: 1fr; }
-    /* Download-Karte direkt unter die Überschrift, damit sie ohne Scrollen sichtbar ist */
-    .hero-text { display: flex; flex-direction: column; align-items: center; text-align: center; }
-    .hero-download { order: 1; width: 100%; }
-    .hero-hint { order: 2; }
-    .hero-text .lead { order: 3; }
-    .hero-text .checks { order: 4; }
+    .hero-text { text-align: center; }
+    .hero-stores { margin-left: auto; margin-right: auto; }
     .lead { margin-left: auto; margin-right: auto; }
     .checks { justify-content: center; }
 
@@ -1401,15 +1361,33 @@ button:focus-visible {
     .channel-tabs { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; margin-left: -24px; margin-right: -24px; padding: 0 24px 4px; }
     .channel-tab { flex-shrink: 0; }
     .channel-cta { flex-direction: column; align-items: stretch; text-align: center; }
-    .hero h1 { margin-bottom: 18px; }
-    .hero-download { padding: 18px; }
-    .hero-app { gap: 12px; margin-bottom: 14px; }
-    .hero-app img { width: 48px; height: 48px; }
-    .hero-app h2 { font-size: 1.35rem; }
-    .hero-app p { font-size: 0.9rem; }
-    .hero-stores .store-btn { flex-basis: 100%; min-height: 58px; }
+    .hero-stores .store-btn { gap: 8px; padding: 8px 10px; }
 }
 
-@media (max-width: 350px) {
-    .hero h1 { font-size: 1.95rem; }
+/* ============================================================
+   INSTAGRAM-KAMPAGNE (nur Handy): kurzer Einstieg, Download sofort sichtbar
+   Nach der Kampagne diesen Block bis KAMPAGNE ENDE löschen.
+   ============================================================ */
+@media (max-width: 860px) {
+    .hero { padding: 24px 0 48px; }
+    .hero-grid { gap: 28px; }
+    .hero .eyebrow,
+    .hero .lead,
+    .hero .checks,
+    .hero-more { display: none; }
+    .hero h1 { font-size: clamp(1.55rem, 7.4vw, 2.2rem); margin-bottom: 18px; }
+    .hero h1 br { display: none; }
+    .hero-hint { margin-bottom: 0; text-wrap: balance; }
+    .hero-visual { max-width: 340px; }
+    .phone-front,
+    .phone-back { transform: none; }
+    .phone figcaption { padding: 5px 10px; font-size: 0.68rem; }
 }
+@media (max-width: 385px) {
+    .hero-stores { gap: 8px; }
+    .hero-stores .store-btn { gap: 7px; padding: 8px 6px; }
+    .hero-stores .store-icon { width: 22px; height: 22px; }
+    .hero-stores .store-text { font-size: 1rem; }
+    .hero-stores .store-text small { font-size: 0.64rem; }
+}
+/* KAMPAGNE ENDE */
